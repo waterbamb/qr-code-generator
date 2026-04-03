@@ -1,0 +1,9 @@
+{
+  "name": "qr-code-generator",
+  "version": "1.0.0",
+  "description": "QR Code Generator API - Generate QR codes for URLs, text, vCards, WiFi, and more",
+  "main": "api/index.js",
+  "dependencies": {
+    "qrcode": "^1.5.3"
+  }
+}
